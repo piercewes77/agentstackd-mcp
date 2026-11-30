@@ -2,7 +2,7 @@
 
 [![AgentStackd MCP connector](https://glama.ai/mcp/connectors/com.agentstackd/directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.agentstackd/directory)
 
-A free, read-only MCP server for searching and comparing the 77 hand-reviewed AI agents and tools listed on [AgentStackd](https://agentstackd.com). No API key.
+A free, read-only MCP server for searching and comparing the 93 hand-reviewed AI agents and tools listed on [AgentStackd](https://agentstackd.com). No API key.
 
 **Remote URL:** https://agentstackd.com/api/mcp
 
