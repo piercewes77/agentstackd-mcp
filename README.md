@@ -121,7 +121,7 @@ Once connected, you can ask things like:
 
 ## Rate limits and access
 
-Free, no API key, read-only. No login and no writes; we don't store your queries. Requests are rate limited to 60 per minute per IP.
+Free, no API key, read-only. No login and no writes. We log basic usage (which method or tool was called, the client name and version, the user agent and country, and a shortened copy of search terms) to see what's useful. No accounts, and we don't store IP addresses. Requests are rate limited to 60 per minute per IP.
 
 ## This repository
 
